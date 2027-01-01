@@ -1,0 +1,12 @@
+
+Enter marks of the subject 1 :29
+Enter marks of the subject 2 :57
+Enter marks of the subject 3 :44
+Total Marks: 130
+Average Marks: 43.333333333333336
+Data type of a: <class 'int'>
+Data type of b: <class 'int'>
+Data type of c: <class 'int'>
+Data type of total: <class 'int'>
+Data type of average: <class 'float'>
+
