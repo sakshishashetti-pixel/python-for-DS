@@ -1,0 +1,6 @@
+Enter first name:sakshi
+Enter last name:shashetti
+Full Name: sakshi shashetti
+Uppercase: <built-in method upper of str object at 0x7a8043271b70>
+Length: 16
+Data Type: <class 'str'>
